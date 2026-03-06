@@ -41,6 +41,7 @@ local options = {
   foldexpr = "v:lua.vim.treesitter.foldexpr()",
   foldlevelstart = 99,
   completeopt = vim.fn.has("nvim-0.11") == 1 and "menuone,noselect,fuzzy" or "menuone,noselect",
+  showmode = false,
 }
 
 for k, v in pairs(options) do
