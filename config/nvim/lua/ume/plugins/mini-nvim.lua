@@ -335,14 +335,7 @@ MiniConfig.sessions = function()
       local root_dir = vim.fn.fnamemodify(cwd, ":t")
 
       if minisessions.detected[root_dir] ~= nil and vim.fn.argc() == 0 then
-        local choice = vim.fn.confirm(
-          string.format("Restore session '%s'?", root_dir),
-          "&Yes\n&No",
-          1 -- Default to Yes
-        )
-        if choice == 1 then
-          minisessions.read(root_dir)
-        end
+        minisessions.read(root_dir)
       end
     end,
   })
